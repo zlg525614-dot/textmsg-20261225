@@ -15,4 +15,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-# gate: UTF-8 text, one sentence, 1 to 240 characters
+# gate: UTF-8 text, one sentence, under 200 characters

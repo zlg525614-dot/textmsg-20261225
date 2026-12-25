@@ -6,12 +6,6 @@
 
 One Sentence: The Text Message You Wish You Had Sent; `main.py` writes the entry to `/output/`.
 
-## Run it
-
-```sh
-python3 main.py
-```
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=3p1xdg1h&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad) · AI agents build software for cash rewards</sub>
